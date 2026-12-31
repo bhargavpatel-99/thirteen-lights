@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Thirteen lights for Neeli</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0a1a2b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-160 -140 320 320'><path fill='%23ff5470' d='M0 -60C-30 -130 -150 -120 -150 -20C-150 60 -60 110 0 160C60 110 150 60 150 -20C150 -120 30 -130 0 -60Z'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage" aria-live="polite"></main>
+<canvas id="sparks" aria-hidden="true"></canvas>
+<nav id="lights" aria-label="Your thirteen lights"></nav>
+<button id="sound" type="button" aria-label="Sound" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500H8L13 5V19L8 14.500H4Z" fill="currentColor"/><path class="on" d="M16 9Q18 12 16 15M18.500 6.500Q22.500 12 18.500 17.500"/><path class="off" d="M16.500 9.500L21.500 14.500M21.500 9.500L16.500 14.500"/></svg></button>
+<button id="play" type="button" aria-label="Play everything by itself" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="off" d="M7.500 4.500L19.500 12L7.500 19.500Z"/><path class="on" d="M6.500 5H10.200V19H6.500ZM13.800 5H17.500V19H13.800Z"/></svg></button>
+<button id="maps" type="button" aria-label="Open our map" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.500L9 4L15 6.500L21 4V17.500L15 20L9 17.500L3 20ZM9 4V17.500M15 6.500V20"/></svg></button>
+<button id="pocket" type="button" aria-label="Your coupons" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7H21V10.200A2 2 0 0 0 21 13.800V17H3V13.800A2 2 0 0 0 3 10.200Z"/><path class="fill" d="M12 15.300L8.900 12.200A1.900 1.900 0 0 1 12 10A1.900 1.900 0 0 1 15.100 12.200Z"/></svg><b></b></button>
+<dialog id="book" aria-label="Your coupons"></dialog>
+<div id="viewer" hidden><img alt=""></div>
+<noscript>This page needs JavaScript turned on.</noscript>
+<script src="memories.js"></script>
+<script src="sound.js"></script>
+<script src="scenes.js"></script>
+<script src="map.js"></script>
+<script src="drive.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
